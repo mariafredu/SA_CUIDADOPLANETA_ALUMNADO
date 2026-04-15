@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260415210946MHQDZP</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604152109462NREKW</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SA Cuidado del planeta: pasado y futuro_alumnado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>SA Propuesta para el alumnado</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776177362924</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Descripción general</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Descripción general</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Descripción general</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odePageId>
+      <odeBlockId>block-1776174179690-9v3c8phbk</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odePageId>
+          <odeBlockId>block-1776174179690-9v3c8phbk</odeBlockId>
+          <odeIdeviceId>idevice-1776174179686-4onfky2fa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Esta situación de aprendizaje tiene como finalidad que el alumnado valore la contribución de la ciencia a la sociedad,  así como visibilizar el papel de las mujeres científicas, promoviendo la igualdad y rompiendo estereotipos de género en el ámbito científico.</p>
+<p>Asimismo,  se pretende que el alumnado analice el impacto ambiental del uso excesivo de envases en productos cotidianos y desarrolle hábitos sostenibles a partir de la reflexión crítica.</p>
+<p>A través de toda la presente SdA, se trabajará con el alumnado la competencia digital. </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776174179686-4onfky2fa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje tiene como finalidad que el alumnado valore la contribución de la ciencia a la sociedad,  así como visibilizar el papel de las mujeres científicas, promoviendo la igualdad y rompiendo estereotipos de género en el ámbito científico.</p>\n<p>Asimismo,  se pretende que el alumnado analice el impacto ambiental del uso excesivo de envases en productos cotidianos y desarrolle hábitos sostenibles a partir de la reflexión crítica.</p>\n<p>A través de toda la presente SdA, se trabajará con el alumnado la competencia digital. </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776174560845-3o2asog2x</odePageId>
+  <odeParentPageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odeParentPageId>
+  <pageName>Sesiones 1 y 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones 1 y 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776174560845-3o2asog2x</odePageId>
+      <odeBlockId>block-1776174563221-2seal9afj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776174560845-3o2asog2x</odePageId>
+          <odeBlockId>block-1776174563221-2seal9afj</odeBlockId>
+          <odeIdeviceId>idevice-1776174563219-ppjout7i4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En la primera sesión, se llevará a cabo una lectura , con preguntas, sobre la figura de Rachel Carson.</p>
+<p>En la segunda sesión, se buscará información sobre Jacques Cousteau (coetáneo de Rachel Carson) y, a priori, más famoso. Con ello, se hará un debate sobre las diferentes oportunidades/barreras para el desarrollo de una carrera científica.</p>
+<p>Finalmente, los datos y conclusiones los plasmaremos en una infografía de Canva (compartida en el canal de Teams).</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776174563219-ppjout7i4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En la primera sesión, se llevará a cabo una lectura , con preguntas, sobre la figura de Rachel Carson.</p>\n<p>En la segunda sesión, se buscará información sobre Jacques Cousteau (coetáneo de Rachel Carson) y, a priori, más famoso. Con ello, se hará un debate sobre las diferentes oportunidades/barreras para el desarrollo de una carrera científica.</p>\n<p>Finalmente, los datos y conclusiones los plasmaremos en una infografía de Canva (compartida en el canal de Teams).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776174560845-3o2asog2x</odePageId>
+      <odeBlockId>block-1776175462606-mam9nipur</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776174560845-3o2asog2x</odePageId>
+          <odeBlockId>block-1776175462606-mam9nipur</odeBlockId>
+          <odeIdeviceId>idevice-1776175462605-pm34y2cu5</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776175462605-pm34y2cu5" title="" href="{{context_path}}/content/resources/plantilla infografía.jpg" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/plantilla infografía.jpg" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776175462605-pm34y2cu5","img_0":{"img":"{{context_path}}/content/resources/plantilla infografía.jpg","thumbnail":"{{context_path}}/content/resources/plantilla infografía.jpg","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776174560845-3o2asog2x</odePageId>
+      <odeBlockId>block-1776176276932-l2xzkk4fl</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776174560845-3o2asog2x</odePageId>
+          <odeBlockId>block-1776176276932-l2xzkk4fl</odeBlockId>
+          <odeIdeviceId>idevice-1776176276932-obdtxmtnq</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776176276932-obdtxmtnq" title="" href="{{context_path}}/content/resources/rubrica infografía.PNG" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/rubrica infografía.PNG" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776176276932-obdtxmtnq","img_0":{"img":"{{context_path}}/content/resources/rubrica infografía.PNG","thumbnail":"{{context_path}}/content/resources/rubrica infografía.PNG","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776175528675-c2s96oiaf</odePageId>
+  <odeParentPageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odeParentPageId>
+  <pageName>sesiones 3 y 4</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>sesiones 3 y 4</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776175528675-c2s96oiaf</odePageId>
+      <odeBlockId>block-1776175533802-9d8ufxvw6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776175528675-c2s96oiaf</odePageId>
+          <odeBlockId>block-1776175533802-9d8ufxvw6</odeBlockId>
+          <odeIdeviceId>idevice-1776175533801-drg5yncr6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En estas sesiones, se explicarán los siguientes apartados:</p>
+<p>- composición del aire</p>
+<p>- capas de la atmósfera</p>
+<p>- importancia y funciones de la atmósfera</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776175533801-drg5yncr6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En estas sesiones, se explicarán los siguientes apartados:</p>\n<p>- composición del aire</p>\n<p>- capas de la atmósfera</p>\n<p>- importancia y funciones de la atmósfera</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776175649818-wopqycgsc</odePageId>
+  <odeParentPageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odeParentPageId>
+  <pageName>Sesiones 5 y 6</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones 5 y 6</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776175649818-wopqycgsc</odePageId>
+      <odeBlockId>block-1776175655939-vkb9vwhp0</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776175649818-wopqycgsc</odePageId>
+          <odeBlockId>block-1776175655939-vkb9vwhp0</odeBlockId>
+          <odeIdeviceId>idevice-1776175655938-5tymr7usx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Actividad: <strong>¿CÓMO VAMOS A CUIDAR EL AIRE Y EL AGUA?</strong></p>
+<p>Se buscan estudiantes de 1º ESO para dirigir el proyecto Ecodiseño Lab.  </p>
+<p>Con esta actividad vuestra misión es concienciar a amigos y familiares de la importancia de reducir los residuos y cuidar los recursos naturales. </p>
+<p>ETAPAS DE LA ACTIVIDAD</p>
+<p>1.    INTRODUCCIÓN</p>
+<p>La actividad comienza con una breve charla sobre la importancia de los envases en nuestra vida cotidiana y su impacto en el medioambiente. Busca varios ejemplos de envases ecológicos y sostenibles y muéstralos a tus compañeros</p>
+<p>2.    INVESTIGACIÓN  </p>
+<p>Escoge un producto de cosmética e higiene personal: desodorante, pasta de dientes, jabón, … e investiga:</p>
+<p>a)    Materiales que componen su envase</p>
+<p>b)    ¿Cómo es el envase, duradero, reutilizable, reciclable?</p>
+<p>c)    ¿Viene sobreempaquetado?</p>
+<p>d)    ¿Se podría comprar el mismo producto a granel?</p>
+<p>e)    ¿Qué características crees que debería tener para ser más respetuoso con el medioambiente?</p>
+<p> </p>
+<p>3.    ECODISEÑO DEL ENVASE  </p>
+<p>¡Nos toca diseñar un nuevo envase! Elaborad un nuevo envase para vuestro producto y dale una puntuación con la siguiente tabla: <br /> <br />¿Hemos usado los materiales justos?<br /> <br />¿Es un envase duradero?<br /> <br />¿Puede reutilizarse?<br /> <br /> ¿Ocupa poco espacio para su transporte?<br /> <br /> ¿Puede reciclarse?<br /> <br /></p>
+<p>4.    PRESENTACIÓN Y DEBATE</p>
+<p>Cada grupo ecológico debe presentar su envase ante la clase y entregar a la profesora un documento donde aparezca todos los pasos que han seguido en la investigación.</p>
+<p>Es importante que expliquéis por qué elegisteis ciertos materiales y cómo el diseño mejora el impacto ambiental.</p>
+<p> </p>
+<p>5.    EVALUACIÓN</p>
+<p>Una vez que todos los grupos presenten su envase cada grupo votará el diseño más sostenible explicando su elección.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776175655938-5tymr7usx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Actividad: <strong>¿CÓMO VAMOS A CUIDAR EL AIRE Y EL AGUA?</strong></p>\n<p>Se buscan estudiantes de 1º ESO para dirigir el proyecto Ecodiseño Lab.  </p>\n<p>Con esta actividad vuestra misión es concienciar a amigos y familiares de la importancia de reducir los residuos y cuidar los recursos naturales. </p>\n<p>ETAPAS DE LA ACTIVIDAD</p>\n<p>1.    INTRODUCCIÓN</p>\n<p>La actividad comienza con una breve charla sobre la importancia de los envases en nuestra vida cotidiana y su impacto en el medioambiente. Busca varios ejemplos de envases ecológicos y sostenibles y muéstralos a tus compañeros</p>\n<p>2.    INVESTIGACIÓN  </p>\n<p>Escoge un producto de cosmética e higiene personal: desodorante, pasta de dientes, jabón, … e investiga:</p>\n<p>a)    Materiales que componen su envase</p>\n<p>b)    ¿Cómo es el envase, duradero, reutilizable, reciclable?</p>\n<p>c)    ¿Viene sobreempaquetado?</p>\n<p>d)    ¿Se podría comprar el mismo producto a granel?</p>\n<p>e)    ¿Qué características crees que debería tener para ser más respetuoso con el medioambiente?</p>\n<p> </p>\n<p>3.    ECODISEÑO DEL ENVASE  </p>\n<p>¡Nos toca diseñar un nuevo envase! Elaborad un nuevo envase para vuestro producto y dale una puntuación con la siguiente tabla: <br /> <br />¿Hemos usado los materiales justos?<br /> <br />¿Es un envase duradero?<br /> <br />¿Puede reutilizarse?<br /> <br /> ¿Ocupa poco espacio para su transporte?<br /> <br /> ¿Puede reciclarse?<br /> <br /></p>\n<p>4.    PRESENTACIÓN Y DEBATE</p>\n<p>Cada grupo ecológico debe presentar su envase ante la clase y entregar a la profesora un documento donde aparezca todos los pasos que han seguido en la investigación.</p>\n<p>Es importante que expliquéis por qué elegisteis ciertos materiales y cómo el diseño mejora el impacto ambiental.</p>\n<p> </p>\n<p>5.    EVALUACIÓN</p>\n<p>Una vez que todos los grupos presenten su envase cada grupo votará el diseño más sostenible explicando su elección.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776175649818-wopqycgsc</odePageId>
+      <odeBlockId>block-1776176239651-ubfmahzls</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776175649818-wopqycgsc</odePageId>
+          <odeBlockId>block-1776176239651-ubfmahzls</odeBlockId>
+          <odeIdeviceId>idevice-1776176239649-yb2lyb5oh</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776176239649-yb2lyb5oh" title="" href="{{context_path}}/content/resources/rubrica envase.PNG" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/rubrica envase.PNG" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776176239649-yb2lyb5oh","img_0":{"img":"{{context_path}}/content/resources/rubrica envase.PNG","thumbnail":"{{context_path}}/content/resources/rubrica envase.PNG","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776176310559-w9nod3joh</odePageId>
+  <odeParentPageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odeParentPageId>
+  <pageName>sesiones 7,8,9</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>sesiones 7,8,9</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776176310559-w9nod3joh</odePageId>
+      <odeBlockId>block-1776176312764-hfe2oa6ts</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776176310559-w9nod3joh</odePageId>
+          <odeBlockId>block-1776176312764-hfe2oa6ts</odeBlockId>
+          <odeIdeviceId>idevice-1776176312764-pmi8lilpz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se elaborará un breakout digital con Genially. Para facilitar la tarea, se compartirá una carpeta en el grupo de Teams. En ella encontraréis:</p>
+<p>- imágenes relacionadas con el tema</p>
+<p>- una propuesta de historia a seguir, aunque podréis modificarla a vuestro gusto</p>
+<p>- unas instrucciones de acceso a la página de Genially.</p>
+<p>El tema del breakout está relacionado con la actividad anterior: empaqueta de productos de uso cotidiano.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776176312764-pmi8lilpz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se elaborará un breakout digital con Genially. Para facilitar la tarea, se compartirá una carpeta en el grupo de Teams. En ella encontraréis:</p>\n<p>- imágenes relacionadas con el tema</p>\n<p>- una propuesta de historia a seguir, aunque podréis modificarla a vuestro gusto</p>\n<p>- unas instrucciones de acceso a la página de Genially.</p>\n<p>El tema del breakout está relacionado con la actividad anterior: empaqueta de productos de uso cotidiano.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-1776176310559-w9nod3joh</odePageId>
+      <odeBlockId>block-1776177146105-4eqndo8g2</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776176310559-w9nod3joh</odePageId>
+          <odeBlockId>block-1776177146105-4eqndo8g2</odeBlockId>
+          <odeIdeviceId>idevice-1776177146103-1okj5t1z6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start -->
+<div class="exe-image-gallery-template">
+  <!-- Idevice content start -->
+  
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1776177146103-1okj5t1z6" title="" href="{{context_path}}/content/resources/rubrica breakout.PNG" class="imageLink">  <div class="imageElement">   <img src="{{context_path}}/content/resources/rubrica breakout.PNG" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div>
+  <!-- Idevice content end -->
+</div>
+<!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776177146103-1okj5t1z6","img_0":{"img":"{{context_path}}/content/resources/rubrica breakout.PNG","thumbnail":"{{context_path}}/content/resources/rubrica breakout.PNG","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1776177241651-tkc2e79bs</odePageId>
+  <odeParentPageId>05146b56-b130-4c34-a9a7-d48aca6d6b9d</odeParentPageId>
+  <pageName>atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1776177241651-tkc2e79bs</odePageId>
+      <odeBlockId>block-1776177247015-mgfdgys00</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1776177241651-tkc2e79bs</odePageId>
+          <odeBlockId>block-1776177247015-mgfdgys00</odeBlockId>
+          <odeIdeviceId>idevice-1776177247014-qx48isanv</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">SA Cuidado del planeta: pasado y futuro</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">-</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">-</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
